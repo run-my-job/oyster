@@ -3,11 +3,11 @@ name: Issue Management
 on:
   schedule:
     - cron: '0 0 * * *' # Runs daily at midnight UTC.
-  workflow_dispatch: # Allows us to manually trigger the action.
+  workflow_dispatch: null # Allows us to manually trigger the action.
 
 jobs:
   manage-issues:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
